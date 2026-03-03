@@ -1,0 +1,16 @@
+Model,Domain,InferenceTime
+facebook/bart-large-cnn,sports,4.398508659998575
+google/pegasus-cnn_dailymail,sports,4.8621471405029295
+sshleifer/distilbart-cnn-12-6,sports,2.6545603275299072
+t5-small,sports,0.30549899737040204
+google/pegasus-pubmed,sports,13.12936266263326
+facebook/bart-large-cnn,politics,4.543529065450032
+google/pegasus-cnn_dailymail,politics,5.3359347979227705
+sshleifer/distilbart-cnn-12-6,politics,2.2091753482818604
+t5-small,politics,0.2741780122121175
+google/pegasus-pubmed,politics,11.944913387298584
+facebook/bart-large-cnn,medicine,4.679572010040284
+google/pegasus-cnn_dailymail,medicine,4.759122880299886
+sshleifer/distilbart-cnn-12-6,medicine,2.4259584585825604
+t5-small,medicine,0.26566832860310874
+google/pegasus-pubmed,medicine,10.470567528406779
